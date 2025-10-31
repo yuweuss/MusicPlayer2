@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/black">
+
+    <!-- PlayerView 播放器 -->
+    <androidx.media3.ui.PlayerView
+        android:id="@+id/player_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+       />
+
+    <!-- 播放/暂停按钮 -->
+    <ImageView
+        android:id="@+id/bt_play"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_gravity="center"
+        android:src="@drawable/ic_play_circle"
+        android:background="@drawable/play_button_bg"
+        android:padding="12dp"
+        android:elevation="10dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:contentDescription="播放/暂停按钮" />
+
+</FrameLayout>
